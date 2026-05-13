@@ -1,0 +1,14 @@
+# Go build artifacts
+*.test
+*.out
+*.exe
+coverage.txt
+
+# IDE
+.idea/
+.vscode/
+
+# Local env files
+.env
+.env.local
+examples/manual/manual
